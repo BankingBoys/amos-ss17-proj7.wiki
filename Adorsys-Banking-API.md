@@ -37,7 +37,7 @@ These classes are required to parse the responses from Adorsys (Json HAL format)
 1. create a new folder for your endpoint in banking.adorsys.api
 2. create an interface for your XEndpoint with the method declarations
 3. create a dummy class DummyXEndpoint and implement the methods of the interface; don't forget to annotate with @BankingApiDummy and @RequestScoped
-4. create a real implementation HttpXEndpoint with calling the real api (implements also the interface, @RequestScoped @Default)
+4. create a real implementation HttpXEndpoint with calling the real api (implements also the interface, @RequestScoped @Default); 
 banking.adorsys.api.json is the right place to add classes that are required to extract data from response (Json HAL format)
 5. add an attribute to BankingApiConfiguration wether the dummy or the real implementation should be used (generate getter as well)
 6. create a new member in BankingApiBinder with the new interface and add a setter to the BankingApiBinder which sets the member depending on the configuration (for this inject dummy with @BankingApiDummy and implementation with @Default; dont forget @Inject over setter); generate a getter for the new member
