@@ -8,8 +8,8 @@ In this class all endpoints of the server are listed and annotated.
 Example:
 
 `@POST("/api/banking")
-
 Call<Void> addBankAccess(@Header("Authorization") String token, @Body BankAccessCredential bankAccessCredential);`
+
 
 Above th method declaration, an annotation (@GET, @POST, @PUT, @DELETE) specifies the REST call type and in brackets the relative URL.
 The Method itself returns a Call<T> with T as response class. Parameters can be passed to specific parts of the Http Request. Here @Header("Authorization") puts the token into a header field Authorization. @Body specifies that this model class will be sent in the Request body.
