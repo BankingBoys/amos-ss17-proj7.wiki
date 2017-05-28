@@ -7,10 +7,11 @@ As dependencies for adressing the REST interface Retrofit v2.0.2, Okhttp v3.2.0,
 In this class all endpoints of the server are listed and annotated.
 Example:
 
+```
 @POST("/api/banking")
 
 Call<Void> addBankAccess(@Header("Authorization") String token, @Body BankAccessCredential bankAccessCredential);
-
+```
 
 Above th method declaration, an annotation (@GET, @POST, @PUT, @DELETE) specifies the REST call type and in brackets the relative URL.
 The Method itself returns a Call<T> with T as response class. Parameters can be passed to specific parts of the Http Request. Here @Header("Authorization") puts the token into a header field Authorization. @Body specifies that this model class will be sent in the Request body.
@@ -22,7 +23,7 @@ MockedXProvider contains a dummy implementation that can be used for offline wal
 
 HttpXProvider handles the real implementation. A typical implementation for calling one REST endpoint and then informing the observer looks like this:
 
-
+```
 final retrofit2.Call<List<BankAccess>> responseMessage = retrofit.create(Restapi.class).getBankAccess(authenticationProvider.getToken());
 
 // Here happens the magic of Retrofit where a ready to sent request is
@@ -83,12 +84,13 @@ responseMessage.enqueue(new Callback<List<BankAccess>>() {
 
 // return observable (code that implements Callback happens after this)
 return observable;
-
+```
 
 ## Calling the method
 
 Calling the method that responses an observable should look like this:
 
+```
 authenticationProvider.login(userID, password)
 
                                 .subscribeOn(Schedulers.newThread())
@@ -121,3 +123,4 @@ authenticationProvider.login(userID, password)
 
                                     }
                                 });
+```
