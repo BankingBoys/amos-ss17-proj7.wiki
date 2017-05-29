@@ -62,6 +62,29 @@
 </tr>
 
 <tr>
+<td>DELETE</td>
+<td>"api/banking/{accessId}"</td>
+<td>AUTHORIZATION = "token"</td>
+<td>none</td>
+<td>
+(200) if entity removed; <br/>
+(403) if not authenticated: String; <br/>
+(400) if bad request -> most likely inputs false: String</td>
+</tr>
+
+<tr>
+<td>DELETE</td>
+<td>"api/banking/{accessId}/{accountId}"</td>
+<td>AUTHORIZATION = "token"</td>
+<td>none</td>
+<td>
+(200) if entity removed; <br/>
+(403) if not authenticated: String; <br/>
+(400) if bad request -> most likely inputs false: String</td>
+</tr>
+
+
+<tr>
 <td></td>
 <td></td>
 <td></td>
