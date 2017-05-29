@@ -13,8 +13,8 @@
 <td>POST</td>
 <td>"/api/auth/register"</td>
 <td>none</td>
-<td>{ "email": "string (email format)", "password": "string", "firstname": "string", "lastname": "string"}</td>
-<td>(200) { "data": "string" }; (400) string</td>
+<td>{ </br>"email": "string (email format)", </br> "password": "string",  </br>"firstname": "string", </br> "lastname": "string" </br>}</td>
+<td>(200) { "data": "string" }; </br> (400) string</td>
 </tr>
 
 <tr>
