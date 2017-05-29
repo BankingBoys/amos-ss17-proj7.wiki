@@ -17,4 +17,4 @@ Here Endpoints are specified. Read [here](/) about our REST interface.
 
 ## Package "banking"
 
-Read [here](/wiki/Server:-Adorsys-Banking-API) more about the banking package and the communication with adorsys api.
+Read [here](/BankingBoys/amos-ss17-proj7/wiki/Server:-Adorsys-Banking-API) more about the banking package and the communication with adorsys api.
