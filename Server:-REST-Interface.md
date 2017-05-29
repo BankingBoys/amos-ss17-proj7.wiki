@@ -80,16 +80,30 @@
 <td>
 (200) if entity removed; <br/>
 (403) if not authenticated: String; <br/>
-(400) if bad request -> most likely inputs false: String</td>
+(400) if bad request -> most likely inputs false: String
+</td>
 </tr>
 
 
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>PUT</td>
+<td>"banking/sync"</td>
+<td>AUTHORIZATION = "token"</td>
+<td>
+[<br/>
+{<br/>
+"bankaccessid": "string",<br/>
+"bankaccountid": "string",<br/>
+"pin": "string"<br/>
+},</br>
+...<br/>
+]
+</td>
+<td>
+(200) if success; <br/>
+(403) if not authenticated: String; <br/>
+(400) if bad request -> most likely inputs false: String
+</td>
 </tr>
 
 </table>
