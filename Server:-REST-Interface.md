@@ -38,7 +38,27 @@
 <td>"api/banking"</td>
 <td>AUTHORIZATION = "token"</td>
 <td>none</td>
-<td>(200) [ <br/>{  <br/>"id":"string",  <br/>"name":"string",  <br/>"bankaccounts": <br/>[  <br/>{"bankid":"string",  <br/>"name":"string",  <br/>"balance":0.0},  <br/>...  <br/>], <br/> "balance":517.59 <br/>},  <br/>... <br/>]</td>
+<td>(200) [ <br/>{  <br/>"id":"string",  <br/>"name":"string",  <br/>"bankaccounts": <br/>[  <br/>{"bankid":"string",  <br/>"name":"string",  <br/>"balance":0.0},  <br/>...  <br/>], <br/> "balance":517.59 <br/>},  <br/>... <br/>]; <br/>
+(403) if not authenticated: String<br/>
+(400) if bad request: String</td>
+</tr>
+
+<tr>
+<td>POST</td>
+<td>"api/banking"</td>
+<td>AUTHORIZATION = "token"</td>
+<td>
+{<br/>
+"bankcode": "string",<br/>
+"banklogin": "string",<br/>
+"pin": "string"<br/>
+}
+</td>
+<td>
+(201) if entity added; <br/>
+(403) if not authenticated: String; <br/>
+(400) if bad request -> most likely inputs false: String
+</td>
 </tr>
 
 <tr>
