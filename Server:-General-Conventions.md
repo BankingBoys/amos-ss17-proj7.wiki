@@ -13,7 +13,7 @@ The repository classes can be injected where required and perform transactions w
 
 ## Package "api"
 
-Here Endpoints are specified. Read [here](/) about our REST interface.
+Here Endpoints are specified. Read [here](/BankingBoys/amos-ss17-proj7/wiki/Server:-REST-Interface) about our REST interface.
 
 ## Package "banking"
 
