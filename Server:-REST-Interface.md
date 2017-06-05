@@ -55,7 +55,21 @@
 }
 </td>
 <td>
-(201) if entity added; <br/>
+(201) if entity added: <br/>
+{<br/>
+"bankaccounts": [<br/>
+{<br/>
+"balance": 646.9699999999996,<br/>
+"bankid": "string",<br/>
+"name": "string"<br/>
+},<br/>
+...<br/>
+],<br/>
+"bankcode": "string",<br/>
+"banklogin": "string",<br/>
+"id": "string",<br/>
+"name": "string"<br/>
+}<br/>
 (403) if not authenticated: String; <br/>
 (400) if bad request -> most likely inputs false: String
 </td>
@@ -100,7 +114,9 @@
 ]
 </td>
 <td>
-(200) if success; <br/>
+(200) if success: <br/>
+
+
 (403) if not authenticated: String; <br/>
 (400) if bad request -> most likely inputs false: String
 </td>
