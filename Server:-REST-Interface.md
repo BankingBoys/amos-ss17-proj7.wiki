@@ -115,7 +115,22 @@
 </td>
 <td>
 (200) if success: <br/>
-
+{<br/>
+"bankaccountbookings": [<br/>
+{<br/>
+"bankaccessid": "TestID0_1071354173544",<br/>
+"bankaccountid": "TestID2_1071697542109",<br/>
+"bookings": [<br/>
+{<br/>
+"amount": 42.4,<br/>
+"date": "2017-06-03T09:13:25.591+02:00"<br/>
+},<br/>
+...<br/>
+]<br/>
+},<br/>
+...<br/>
+]<br/>
+}<br/>
 
 (403) if not authenticated: String; <br/>
 (400) if bad request -> most likely inputs false: String
