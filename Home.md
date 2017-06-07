@@ -5,7 +5,8 @@ Welcome to the amos-ss17-proj7 wiki!
 - Travis CI Dashboard (Building): https://travis-ci.org/BankingBoys/amos-ss17-proj7/
 - HockeyApp Dashboard (Deployment): https://rink.hockeyapp.net/manage/apps/549004
 - Programming language: Java
-- User named "test@user.de" provides dummy data (create user if it doesn't exist)
+- User named "test@user.de" provides dummy data (create user if it doesn't exist); password should be "test"
+
 
 # Our Vision:
 "The Adorsys banking app helps the user to keep track of all his bank accounts and transactions in a simple way. Not only the user can look at the transactions for one banking account, 
