@@ -175,7 +175,7 @@
 }<br/>
 </td>
 <td>
-(200) if successful <br/>
+(201) if successful <br/>
 (403) if not authenticated: String<br/>
 (400) if bad request: String
 </td>
