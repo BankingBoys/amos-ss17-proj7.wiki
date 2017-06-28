@@ -137,4 +137,10 @@
 </td>
 </tr>
 
+<tr>
+<td>GET</td>
+<td>"savings"</td>
+<td>AUTHORIZATION = "token"</td>
+</tr>
+
 </table>
