@@ -141,6 +141,23 @@
 <td>GET</td>
 <td>"savings"</td>
 <td>AUTHORIZATION = "token"</td>
+<td>None</td>
+<td>
+(200) <br/>
+[<br/>
+{<br/>
+"id":12345,<br/>
+"name":"string",<br/>
+"currentbalance": 11.23,<br/>
+"goalbalance": 517.59,<br/>
+"finaldate: 1239801283091283<br/>
+},<br/>
+...<br/>
+];<br/>
+
+(403) if not authenticated: String<br/>
+(400) if bad request: String
+</td>
 </tr>
 
 </table>
