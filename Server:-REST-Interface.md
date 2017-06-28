@@ -160,4 +160,24 @@
 </td>
 </tr>
 
+
+
+<tr>
+<td>POST</td>
+<td>"savings"</td>
+<td>AUTHORIZATION = "token"</td>
+<td>
+{<br/>
+"name":"string",<br/>
+"currentbalance": 11.23,<br/>
+"goalbalance": 517.59,<br/>
+"finaldate: 1239801283091283<br/>
+}<br/>
+</td>
+<td>
+(200) if successful <br/>
+(403) if not authenticated: String<br/>
+(400) if bad request: String
+</td>
+</tr>
 </table>
