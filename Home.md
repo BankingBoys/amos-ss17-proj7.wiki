@@ -5,7 +5,7 @@ Welcome to the amos-ss17-proj7 wiki!
 - Travis CI Dashboard (Building): https://travis-ci.org/BankingBoys/amos-ss17-proj7/
 - HockeyApp Dashboard (Deployment): https://rink.hockeyapp.net/manage/apps/549004
 - Programming language: Java
-- User named "test@user.de" provides dummy data (create user if it doesn't exist); password should be "test"
+- User named "test@user.de" provides dummy data (create user if it doesn't exist); password should be "test123"
 
 
 # Our Vision:
