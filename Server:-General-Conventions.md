@@ -7,9 +7,9 @@
 
 ## Package "persistence"
 
-The persistence package contains a class EntityManagerFactoryProvider that provides all the repository classes with a configured entity manager (-> password for db out of environment variable VIRTUAL_LEDGER_DB_PASSWORD)
+Spring Repository pattern is used to perform queries on the database. The configuration of the database connection is stored in the "ressources/application.properties" file. In the current configuration the password of the database is read from the environment variable "VIRTUAL_LEDGER_DB_PASSWORD", so that we do not need to check it in into GitHub.
 
-The repository classes can be injected where required and perform transactions with database. In failures a rollback is usually performed.
+The model classes with the JAP / Hibernate annotation can be found in the package "model".
 
 ## Package "api"
 
@@ -18,3 +18,7 @@ Here Endpoints are specified. Read [here](/BankingBoys/amos-ss17-proj7/wiki/Serv
 ## Package "banking"
 
 Read [here](/BankingBoys/amos-ss17-proj7/wiki/Server:-Adorsys-Banking-API) more about the banking package and the communication with adorsys api.
+
+## Package "contacts" / "savings"
+
+In these packages are the logic operations stored that are required to manage SavingAccounts and Contacts.
