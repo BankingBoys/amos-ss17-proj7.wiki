@@ -1,7 +1,7 @@
 Welcome to the amos-ss17-proj7 wiki!
 
 # General information:
-- Lowest SDK support: API 15
+- Lowest SDK support: API 18
 - Travis CI Dashboard (Building): https://travis-ci.org/BankingBoys/amos-ss17-proj7/
 - HockeyApp Dashboard (Deployment): https://rink.hockeyapp.net/manage/apps/549004
 - Programming language: Java
