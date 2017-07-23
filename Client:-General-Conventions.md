@@ -13,11 +13,8 @@
 - contains the communication with the server
 - structured in "auth" for login and register and "banking" for bank accesses and accounts
 
-## Package "authentication"
+## Package "api.auth"
 - encapsulates the logic of login and register
-
-## Package "bankingOverview"
-- encapsulates the logic for displaying the banking overview (Balance, Bank Accesses, Bank Accounts, etc.)
 
 ## Package "config"
 - encapsulates configuration logic of the app
@@ -25,6 +22,11 @@
 ## Package "dagger"
 - encapsulates the dependency injection framework dagger
 
-## Package "menu"
-- encapsulates the logic for the main menu
+## Package "data"
+- holds the classes that do the management of the data received from the server
 
+## Package "localStorage"
+- encapsulates the logic for accesing the local SqlLite DB
+
+## Package "views"
+- holds the view elements with the corresponding logic
